@@ -1,0 +1,53 @@
+@use '../utils' as *;
+
+.decoration {
+  position: relative;
+
+  max-width: 250px;
+  margin-inline: auto;
+
+  @include desktop {
+    max-width: unset;
+    margin-inline: 0;
+  }
+
+  &__ico {
+    --block-offset: calc(0px - (var(--size) / 8));
+
+    position: absolute;
+    width: var(--size, 30%);
+    z-index: 1;
+    filter: drop-shadow(0 10px 17px rgba(#110800, .48));
+
+    &--top-left {
+      top: var(--block-offset);
+      left: 0;
+    }
+
+    &--top-right {
+      top: var(--block-offset);
+      right: 0;
+    }
+
+    &--bottom-left {
+      bottom: var(--block-offset);
+      left: 0;
+    }
+
+    &--bottom-right {
+      bottom: var(--block-offset);
+      right: 0;
+    }
+  }
+
+  &__content {
+    max-width: 70%;
+    margin-inline: auto;
+    overflow: hidden;
+    border-radius: $radius-mob;
+
+    @include desktop {
+      border-radius: $radius-desk;
+    }
+  }
+}

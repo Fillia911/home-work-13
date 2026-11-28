@@ -1,0 +1,76 @@
+@use '../utils' as *;
+
+body {
+  @include font-size(14px, 20px);
+
+  min-width: 320px;
+  background: $gradient-body;
+  font-family: $font-sans;
+  line-height: 1.7;
+  color: $gray;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0 0 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: $white;
+}
+
+h1, .text-h1 {
+  @include font-size(48px, 70px);
+}
+
+h2, .text-h2 {
+  @include font-size(26px, 44px);
+}
+
+h3, .text-h3 {
+  @include font-size(22px, 33px);
+}
+
+h4, .text-h4 {
+  @include font-size(18px, 29px);
+}
+
+h5, .text-h5 {
+  @include font-size(16px, 25px);
+}
+
+h6, .text-h6 {
+  @include font-size(14px, 20px);
+}
+
+.white-text {
+  color: $white;
+}
+
+p,
+ul,
+ol,
+dl {
+  margin: 0 0 20px;
+}
+
+:where(h1, h2, h3, h4, h5, h6, p, ul, ol, dl, blockquote):last-child {
+  margin-bottom: 0;
+}
+
+a {
+  color: inherit;
+
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}

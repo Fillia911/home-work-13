@@ -1,0 +1,43 @@
+// colors
+$black: #000;
+$white: #fff;
+$gray: #a3a3a3;
+
+$brown: #1D0800;
+$brown800: #210A01;
+
+$orange400: #fe9c1c;
+$orange500: #ff5d29;
+
+$blue400: #2563eb;
+$purple500: #7c3aed;
+
+@property --c1 {
+  syntax: '<color>';
+  inherits: false;
+  initial-value: #{$orange400};
+}
+
+@property --c2 {
+  syntax: '<color>';
+  inherits: false;
+  initial-value: #{$orange500};
+}
+
+$gradient-body: linear-gradient(245.71deg, #1E0C00 4.96%, #1F0700 33.7%, #170A00 68.41%, #1E0D00 96.42%);
+$gradient: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
+
+// fonts
+$font-sans: 'Mulish', 'Arial', 'Helvetica', sans-serif;
+
+// animation
+$duration: 0.3s;
+$easing: ease-in-out;
+
+// layout
+$desktop: 1510px;
+$container-width: 1255px;
+$container-gutter: 25px;
+
+$radius-mob: 25px;
+$radius-desk: 45px;

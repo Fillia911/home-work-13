@@ -1,0 +1,91 @@
+@use '../utils' as *;
+
+.btn {
+  @extend %gradient-control;
+  @include font-size(14px, 18px);
+
+  width: 100%;
+  padding: 11px 15px;
+  border-radius: 999px;
+  font-weight: 500;
+  line-height: 1;
+  text-align: center;
+
+  &--large {
+    @include font-size(16px, 22px);
+
+    padding: 20px 15px;
+  }
+
+  &--outline {
+    position: relative;
+    isolation: isolate;
+    background: none;
+    color: $orange400;
+
+    @include transition(--c1, --c2, color);
+
+    &::before,
+    &::after {
+      --c1: inherit;
+      --c2: inherit;
+
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      border-radius: inherit;
+      background: $gradient;
+    }
+
+    &::before {
+      padding: 2px;
+      mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+      mask-composite: exclude;
+    }
+
+    &::after {
+      @include transition(opacity);
+
+      opacity: 0;
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: $white;
+
+      &::after {
+        opacity: 1;
+      }
+    }
+  }
+}
+
+.btns-list {
+  @include list-reset;
+
+  width: clamp(270px, 75%, 390px);
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+
+  li {
+    &:first-child {
+      grid-area: 1 / 1 / 2 / 10;
+      z-index: 10;
+    }
+
+    &:last-child {
+      grid-area: 1 / 8 / 2 / -1;
+
+      .btn {
+        padding-left: 35px;
+
+        @include desktop {
+          padding-left: 50px;
+        }
+      }
+    }
+  }
+}

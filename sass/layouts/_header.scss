@@ -1,0 +1,152 @@
+@use '../utils' as *;
+
+.header {
+  padding: 25px 0;
+
+  @include desktop {
+    padding: 0;
+  }
+
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 15px;
+  }
+
+  &__menu {
+    @include list-reset;
+
+    @include desktop {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-size: 18px;
+    }
+
+    a {
+      @include desktop {
+        @include gradient-text;
+
+        --c1: #{$gray};
+        --c2: #{$gray};
+
+        position: relative;
+        display: block;
+        padding: 60px 15px;
+        text-decoration: none;
+
+        &::before {
+          @include gradient-hover;
+          @include transition(--c1, --c2, opacity);
+          @include size(6px);
+
+          content: '';
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          translate: -50% calc(-50% + 1ch + 10px);
+          border-radius: 50%;
+          opacity: 0;
+        }
+
+        &:hover,
+        &:focus-visible {
+          --c1: #{$orange400};
+          --c2: #{$orange500};
+
+          &::before {
+            opacity: 1;
+          }
+        }
+      }
+    }
+
+    nav:has(&) {
+      display: none;
+
+      @include desktop {
+        display: flex;
+      }
+    }
+  }
+
+  &__ctas {
+    @include list-reset;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 25px;
+  }
+
+  &__hide-mob {
+    display: none;
+
+    @include desktop {
+      display: block;
+    }
+  }
+
+  &__hide-desk {
+    @include desktop {
+      display: none;
+    }
+  }
+}
+
+.cart {
+  @extend %gradient-control;
+  @include size(30px);
+
+  padding: 7px;
+  border-radius: 50%;
+
+  @include desktop {
+    @include size(40px);
+  }
+
+  &__ico {
+    @include size(100%);
+
+    display: block;
+  }
+}
+
+.opener {
+  @include size(25px, 20px);
+
+  display: block;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  &__line {
+    @include size(100%, 2px);
+    @include gradient-hover;
+
+    position: relative;
+    display: block;
+    border-radius: 5px;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      width: inherit;
+      height: inherit;
+      background: inherit;
+      border-radius: inherit;
+    }
+
+    &::before {
+      top: -8px;
+    }
+
+    &::after {
+      bottom: -8px;
+    }
+  }
+}

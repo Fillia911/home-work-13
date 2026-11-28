@@ -1,0 +1,12 @@
+@use 'vars' as *;
+@use 'mixins' as *;
+
+%gradient-control {
+  @include gradient-hover;
+
+  display: block;
+  border: none;
+  color: $white;
+  text-decoration: none;
+  cursor: pointer;
+}

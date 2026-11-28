@@ -1,0 +1,95 @@
+@use '../utils' as *;
+
+.filter {
+  
+  &__list {
+    @include list-reset;
+    
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    
+    @include desktop {
+      grid-template-columns: unset;
+      grid-auto-flow: column;
+    }
+  }
+  
+  &__content {
+    @include list-reset;
+    
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 15px;
+    
+    @include desktop {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 55px 20px;
+    }
+  }
+  
+  &__item {
+    
+    &--wide {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+.product {
+  // border: 1px solid #ccc;
+  background: $brown800;
+  padding: 0 15px 15px 15px;
+  border-radius: $radius-mob;
+  display: grid;
+  justify-items: center;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 15px;
+  
+  @include desktop {
+    padding: 0 25px 25px 25px;
+    border-radius: $radius-desk;
+  }
+
+  & > * {
+    grid-column: 1 / -1;
+    max-width: 120px;
+
+    @include desktop {
+      max-width: 195px;
+    }
+  }
+  
+  &__img {
+    width: 68%;
+    margin-inline: auto;
+  }
+
+  &__title {
+    font-weight: 500;
+    text-align: center;
+    margin: 0;
+  }
+
+  &__desc {
+    @include font-size(9px, 14px);
+
+    max-width: unset;
+    margin: 0;
+  }
+  
+  &__sizes {
+    border: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__price {
+    grid-column: unset;
+    margin: 0;
+  }
+  
+  &__counter {
+    grid-column: unset;
+  }
+}

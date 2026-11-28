@@ -1,0 +1,35 @@
+@use '../utils' as *;
+
+.columns {
+  --_gap: 65px;
+
+	display: flex;
+	flex-direction: column;
+	gap: var(--_gap);
+	
+	@include desktop {
+		align-items: center;
+		flex-direction: row;
+		justify-content: space-between;
+		flex-wrap: wrap;
+	}
+	
+	& > .columns__column {
+		@include desktop {
+			width: calc((100% - var(--_gap)) / 2);
+		}
+	}
+	
+	&[style*="--_column-width"] {
+		& > :not(.columns__column--width) {
+			flex: 1;
+			width: auto;
+		}
+		
+		& > .columns__column--width {
+			@include desktop {
+				width: calc(var(--_column-width) * 100% / $container-width);
+			}
+		}
+	}
+}

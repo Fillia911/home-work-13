@@ -1,0 +1,72 @@
+@use 'vars' as *;
+
+// media
+@mixin desktop {
+  @media (width >= $desktop) {
+    @content;
+  }
+}
+
+// animation
+@mixin transition($props...) {
+  transition-property: $props;
+  transition-duration: $duration;
+  transition-timing-function: $easing;
+}
+
+// font-size
+@mixin font-size($mob, $desk) {
+  font-size: $mob;
+
+  @include desktop {
+    font-size: $desk;
+  }
+}
+
+// width and height
+@mixin size($w, $h: $w) {
+  width: $w;
+  height: $h;
+}
+
+// list reset
+@mixin list-reset {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+// box-shadow
+@mixin box-shadow($color: $orange400, $opacity: .3) {
+  box-shadow: 0 4px 30px rgba($color, $opacity);
+}
+
+// gradient
+@mixin gradient-hover($trigger: null) {
+  @include transition(--c1, --c2);
+
+  background: $gradient;
+
+  @if $trigger {
+    #{$trigger}:hover &,
+    &:focus-visible {
+      --c1: #{$blue400};
+      --c2: #{$purple500};
+    }
+  } @else {
+
+    &:hover,
+    &:focus-visible {
+      --c1: #{$blue400};
+      --c2: #{$purple500};
+    }
+  }
+}
+
+// gradient text
+@mixin gradient-text {
+  @include gradient-hover;
+
+  background-clip: text;
+  color: transparent;
+}
