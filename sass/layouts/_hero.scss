@@ -112,7 +112,7 @@
   }
 
   &__play {
-    @include gradient-hover('.video__holder');
+    @include gradient('fill', $trigger: '.video__holder');
     @include transition(--c1, --c2, scale);
 
     width: 30%;

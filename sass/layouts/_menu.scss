@@ -23,9 +23,9 @@
   }
 
   &__btn {
-    @include box-shadow(#FF6B00, 0.06);
-    @extend %gradient-control;
+    @extend %button;
     @include font-size(12px, 20px);
+    @include box-shadow(#ff6b00, 0.06);
 
     --c1: #{$brown800};
     --c2: #{$brown800};
@@ -95,7 +95,7 @@
   }
 
   &__img {
-    @include box-shadow(#FF8A00, 0.18);
+    @include box-shadow(#ff8a00, 0.18);
 
     width: 65%;
     margin-top: calc(var(--overlap) * -1);
@@ -121,8 +121,7 @@
   }
 
   &__size {
-    @extend %gradient-control;
-    @include gradient-border(1px);
+    @include gradient('outline', 1px);
     @include size(24px);
 
     --c1: #{$gray};
@@ -140,23 +139,13 @@
   }
 
   &__btn {
-    @extend %gradient-control;
-    @include font-size(11px, 18px);
-
     padding: 8px 10px;
-    border-radius: 999px;
-    font-weight: 400;
-    line-height: 1;
-    text-align: center;
 
     @include desktop {
       padding: 14px 15px;
     }
 
-    &--outline {
-      @include gradient-border;
-      @include font-size(10px, 16px);
-
+    &.btn--outline {
       padding-block: 7px;
 
       @include desktop {
@@ -196,7 +185,6 @@
   }
 
   &__counter-btn {
-    @extend %gradient-control;
     @include size(12px);
 
     display: grid;
@@ -212,8 +200,8 @@
       font-size: 14px;
     }
 
-    &--outline {
-      @include gradient-border(1px);
+    &.btn--outline {
+      @include gradient('outline', 1px);
 
       --c1: #{$gray};
       --c2: #{$gray};

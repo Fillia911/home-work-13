@@ -26,7 +26,7 @@
 
     a {
       @include desktop {
-        @include gradient-text;
+        @include gradient('text');
 
         --c1: #{$gray};
         --c2: #{$gray};
@@ -96,7 +96,7 @@
 }
 
 .cart {
-  @extend %gradient-control;
+  @extend %button;
   @include size(30px);
 
   padding: 7px;
@@ -124,7 +124,7 @@
 
   &__line {
     @include size(100%, 2px);
-    @include gradient-hover;
+    @include gradient('fill', $trigger: '.opener');
 
     position: relative;
     display: block;

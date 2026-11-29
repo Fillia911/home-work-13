@@ -8,19 +8,21 @@ $brown800: #210A01;
 
 $orange400: #fe9c1c;
 $orange500: #ff5d29;
+$orange700: #b66801;
+$orange800: #a42900;
 
-$blue400: #2563eb;
-$purple500: #7c3aed;
+// $blue400: #2563eb;
+// $purple500: #7c3aed;
 
 @property --c1 {
   syntax: '<color>';
-  inherits: false;
+  inherits: true;
   initial-value: #{$orange400};
 }
 
 @property --c2 {
   syntax: '<color>';
-  inherits: false;
+  inherits: true;
   initial-value: #{$orange500};
 }
 

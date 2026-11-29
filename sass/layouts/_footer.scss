@@ -79,7 +79,7 @@
   }
 
   &__phone {
-    @include gradient-text;
+    @include gradient('text');
     @include font-size(14px, 20px);
 
     font-weight: 500;
@@ -119,7 +119,6 @@
 
     display: block;
 
-    // facebook symbol has no inner padding in its viewBox, so it looks bigger
     &--small {
       scale: 0.75;
     }

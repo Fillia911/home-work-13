@@ -1,7 +1,7 @@
 @use '../utils' as *;
 
 .btn {
-  @extend %gradient-control;
+  @extend %button;
   @include font-size(14px, 18px);
 
   width: 100%;
@@ -22,7 +22,7 @@
   }
 
   &--outline {
-    @include gradient-border;
+    @include gradient('outline', 2px);
   }
 }
 

@@ -1,13 +1,11 @@
 @use 'vars' as *;
 @use 'mixins' as *;
 
-%gradient-control {
-  @include gradient-hover;
+%button {
+  @include gradient('fill');
 
   display: block;
-  border: none;
   font-family: inherit;
   color: $white;
   text-decoration: none;
-  cursor: pointer;
 }

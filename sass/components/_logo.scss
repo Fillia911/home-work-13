@@ -1,7 +1,7 @@
 @use '../utils' as *;
 
 .logo {
-  @include gradient-text;
+  @include gradient('text');
   @include font-size(24px, 35px);
 
   font-weight: 800;
