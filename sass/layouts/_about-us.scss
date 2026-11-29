@@ -1,0 +1,56 @@
+@use '../utils' as *;
+
+.about-us {
+  padding-bottom: 70px;
+
+  @include desktop {
+    padding-bottom: 120px;
+  }
+
+  &__columns {
+    .columns__column:first-child {
+      max-width: 490px;
+    }
+  }
+
+  &__decoration {
+    max-width: 255px;
+    margin-inline: auto;
+    @include desktop {
+      max-width: unset;
+      margin: 0;
+    }
+
+    .decoration__ico {
+      &--right-top {
+        --horizontal-offset: -45px;
+        --vertical-offset: -20px;
+
+        width: 100px;
+        @include desktop {
+          --horizontal-offset: -85px;
+          --vertical-offset: -40px;
+
+          width: 185px;
+        }
+      }
+
+      &--left-bottom {
+        --horizontal-offset: -30px;
+        --vertical-offset: -30px;
+
+        width: 100px;
+        @include desktop {
+          --horizontal-offset: -110px;
+          --vertical-offset: -65px;
+
+          width: 165px;
+        }
+      }
+    }
+
+    .decoration__content {
+      @include box-shadow(#671900, 0.23);
+    }
+  }
+}

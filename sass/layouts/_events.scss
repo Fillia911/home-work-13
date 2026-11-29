@@ -1,0 +1,114 @@
+@use '../utils' as *;
+
+.events {
+  padding-bottom: 50px;
+
+  @include desktop {
+    padding-bottom: 110px;
+  }
+}
+
+.events-grid {
+  @include list-reset;
+  
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  
+  @include desktop {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 25px;
+  }
+  
+  &__item {
+    @include desktop {
+      grid-column: span 2;
+    }
+    
+    &--heading {
+      order: -1;
+      grid-column: span 2;
+      @include desktop {
+        order: 0;
+      }
+    }
+    
+    &--wide {
+      @include desktop {
+        grid-column: span 3;
+      }
+    }
+  }
+}
+
+.event__decoration {
+  height: 100%;
+  min-height: 120px;
+  background-color: $brown800;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 15px;
+  display: flex;
+  align-items: flex-end;
+  border-radius: $radius-mob;
+  
+  @include desktop {
+    min-height: 260px;
+    padding: 40px 25px;
+    border-radius: $radius-desk;
+  }
+  
+  &:not([style*="background-image"]) {
+    background-color: unset;
+    padding: 0;
+    text-align: right;
+    
+    .decoration__content {
+      max-width: unset;
+    }
+  }
+  
+  .decoration__content {
+    border-radius: 0;
+    max-width: 205px;
+  }
+  
+  .decoration__ico {
+    display: none;
+    
+    @include desktop {
+      display: block;
+    }
+  }
+  
+  &--01 {
+    
+    .decoration__ico {
+      --horizontal-offset: -105px;
+      --vertical-offset: -85px;
+      
+      width: 155px;
+    }
+  }
+  
+  &--02 {
+    
+    .decoration__ico {
+      --horizontal-offset: -85px;
+      --vertical-offset: 30px;
+      
+      width: 165px;
+    }
+  }
+  
+  &--03 {
+    
+    .decoration__ico {
+      --horizontal-offset: -85px;
+      --vertical-offset: -40px;
+
+      width: 140px;
+    }
+  }
+}

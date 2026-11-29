@@ -3,46 +3,37 @@
 .decoration {
   position: relative;
 
-  max-width: 250px;
-  margin-inline: auto;
-
-  @include desktop {
-    max-width: unset;
-    margin-inline: 0;
-  }
-
   &__ico {
-    --block-offset: calc(0px - (var(--size) / 8));
+    --horizontal-offset: 0;
+    --vertical-offset: 0;
 
     position: absolute;
-    width: var(--size, 30%);
-    z-index: 1;
+    width: 100px;
     filter: drop-shadow(0 10px 17px rgba(#110800, .48));
+    z-index: 10;
 
-    &--top-left {
-      top: var(--block-offset);
-      left: 0;
+    &--left-top {
+      top: var(--vertical-offset);
+      left: var(--horizontal-offset);
     }
 
-    &--top-right {
-      top: var(--block-offset);
-      right: 0;
+    &--right-top {
+      top: var(--vertical-offset);
+      right: var(--horizontal-offset);
     }
 
-    &--bottom-left {
-      bottom: var(--block-offset);
-      left: 0;
+    &--left-bottom {
+      bottom: var(--vertical-offset);
+      left: var(--horizontal-offset);
     }
 
-    &--bottom-right {
-      bottom: var(--block-offset);
-      right: 0;
+    &--right-bottom {
+      bottom: var(--vertical-offset);
+      right: var(--horizontal-offset);
     }
   }
 
   &__content {
-    max-width: 70%;
-    margin-inline: auto;
     overflow: hidden;
     border-radius: $radius-mob;
 

@@ -1,209 +1,623 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Homework 13</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-  href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap"
-  rel="stylesheet"
-  />
-  
-  <link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css"
-  />
-  
-  <link rel="stylesheet" href="./css/main.css" />
-</head>
-<body>
-  <header id="header" class="header">
-    <div class="container">
-      <div class="header__wrapper">
-        <a class="logo" href="#">pizzashop</a>
-        <nav>
-          <ul class="header__menu">
-            <li><a href="#">Home</a></li>
-            <li><a href="#menu">Menu</a></li>
-            <li><a href="#events">Events</a></li>
-            <li><a href="#about">About us</a></li>
-          </ul>
-        </nav>
-        <ul class="header__ctas">
-          <li class="header__hide-mob">
-            <a class="btn" href="#">Log in</a>
-          </li>
-          <li>
-            <button class="cart" type="button">
-              <svg class="cart__ico" aria-hidden="true">
-                <use href="./images/sprites.svg#shopping-bag"></use>
-              </svg>
-            </button>
-          </li>
-          <li class="header__hide-desk">
-            <button class="opener" type="button">
-              <span class="opener__line"></span>
-            </button>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </header>
-  <main id="main">
-    <section class="hero">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Homework 13</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css"
+    />
+
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <header id="header" class="header">
       <div class="container">
-        <div
-        class="hero__columns columns"
-        style="--_column-width: 650px"
-        >
-        <div class="columns__column">
-          <h1>The Fastest Pizza Delivery</h1>
-          <p>
-            We will deliver juicy pizza for your family in 30 minutes, if
-            the courier is late -
-            <span class="white-text">pizza is free!</span>
-          </p>
-          <div class="hero__video video">
-            <span class="video__title">Cooking process:</span>
-            <div class="video__holder">
-              <img
-              class="video__preview"
-              src="./images/video-01.jpg"
-              alt=""
-              />
-              <button class="video__play" type="button"></button>
-            </div>
-          </div>
-          <ul class="hero__btns btns-list">
-            <li>
-              <a class="btn btn--large" href="#">To order</a>
+        <div class="header__wrapper">
+          <a class="logo" href="#">pizzashop</a>
+          <nav>
+            <ul class="header__menu">
+              <li><a href="#">Home</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#events">Events</a></li>
+              <li><a href="#about">About us</a></li>
+            </ul>
+          </nav>
+          <ul class="header__ctas">
+            <li class="header__hide-mob">
+              <a class="btn" href="#">Log in</a>
             </li>
             <li>
-              <a class="btn btn--large btn--outline" href="#">Pizza-Menu</a>
+              <button class="cart" type="button">
+                <svg class="cart__ico" aria-hidden="true">
+                  <use href="./images/sprites.svg#shopping-bag"></use>
+                </svg>
+              </button>
+            </li>
+            <li class="header__hide-desk">
+              <button class="opener" type="button">
+                <span class="opener__line"></span>
+              </button>
             </li>
           </ul>
         </div>
-        <div class="columns__column columns__column--width">
-          <div class="hero__decoration decoration">
-            <img
-            class="decoration__ico decoration__ico--top-right"
-            style="--size: 32%"
-            src="./images/decoration-01.png"
-            alt=""
-            />
-            <img
-            class="decoration__ico decoration__ico--bottom-left"
-            style="--size: 30%"
-            src="./images/decoration-02.png"
-            alt=""
-            />
-            <div class="decoration__content">
-              <img src="./images/img-01.jpg" alt="" />
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="container">
+          <div class="hero__columns columns" style="--_column-width: 455px">
+            <div class="columns__column">
+              <h1>The Fastest Pizza Delivery</h1>
+              <p>
+                We will deliver juicy pizza for your family in 30 minutes, if
+                the courier is late -
+                <span class="white-text">pizza is free!</span>
+              </p>
+              <div class="hero__video video">
+                <span class="video__title">Cooking process:</span>
+                <div class="video__holder">
+                  <img
+                    class="video__preview"
+                    src="./images/video-01.jpg"
+                    alt=""
+                  />
+                  <button class="video__play" type="button"></button>
+                </div>
+              </div>
+              <ul class="hero__btns btns-list">
+                <li>
+                  <a class="btn btn--large" href="#">To order</a>
+                </li>
+                <li>
+                  <a class="btn btn--large btn--outline" href="#">Pizza-Menu</a>
+                </li>
+              </ul>
+            </div>
+            <div class="columns__column columns__column--width">
+              <div class="hero__decoration decoration">
+                <img
+                  class="decoration__ico decoration__ico--right-top"
+                  src="./images/decoration-01.png"
+                  alt=""
+                />
+                <img
+                  class="decoration__ico decoration__ico--left-bottom"
+                  src="./images/decoration-02.png"
+                  alt=""
+                />
+                <div class="decoration__content">
+                  <img src="./images/img-01.jpg" alt="" />
+                </div>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-  <section class="menu">
-    <div class="container">
-      <div class="heading">
-        <h2 class="text-h1">Menu</h2>
-      </div>
-      <div class="filter">
-        <ul class="filter__list">
-          <li>
-            <button class="filter__btn" type="button">Show All</button>
-          </li>
-          <li>
-            <button class="filter__btn" type="button">Meat</button>
-          </li>
-          <li>
-            <button class="filter__btn" type="button">Vegetarian</button>
-          </li>
-          <li>
-            <button class="filter__btn" type="button">Sea products</button>
-          </li>
-          <li>
-            <button class="filter__btn" type="button">Mushroom</button>
-          </li>
-        </ul>
-        <ul class="filter__content">
-          <li class="filter__item">
-            <article class="product">
-              <img class="product__img" src="./images/img-02.png" alt="Italian pizza" />
-              <h3 class="product__title text-h5">Italian</h3>
-              <p class="product__desc">Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
-              <fieldset class="product__sizes">
-                <label><input type="radio" name="size-italian" value="22" /> 22</label>
-                <label><input type="radio" name="size-italian" value="28" checked /> 28</label>
-                <label><input type="radio" name="size-italian" value="33" /> 33</label>
-              </fieldset>
-              <button class="btn btn--outline" type="button">+ Ingredients</button>
-              <p class="product__price">8,35 <sup>$</sup></p>
-              <div class="product__counter">
-                <button type="button" aria-label="Decrease">−</button>
-                <output>1</output>
-                <button type="button" aria-label="Increase">+</button>
+      </section>
+      <section class="menu">
+        <div class="container">
+          <div class="heading">
+            <h2 class="text-h1">Menu</h2>
+          </div>
+          <div class="filter">
+            <ul class="filter__list">
+              <li>
+                <button class="filter__btn" type="button">Show All</button>
+              </li>
+              <li>
+                <button class="filter__btn" type="button">Meat</button>
+              </li>
+              <li>
+                <button class="filter__btn" type="button">Vegetarian</button>
+              </li>
+              <li>
+                <button class="filter__btn" type="button">Sea products</button>
+              </li>
+              <li>
+                <button class="filter__btn" type="button">Mushroom</button>
+              </li>
+            </ul>
+            <ul class="filter__content">
+              <li class="filter__item">
+                <article class="product">
+                  <img class="product__img" src="./images/img-02.png" alt="" />
+                  <h3 class="product__title text-h5">Italian</h3>
+                  <p class="product__desc">
+                    Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                    meat...
+                  </p>
+                  <div class="product__sizes">
+                    <button class="product__size" type="button">22</button>
+                    <button class="product__size" type="button">28</button>
+                    <button class="product__size" type="button">33</button>
+                  </div>
+                  <button
+                    class="product__btn product__btn--outline"
+                    type="button"
+                  >
+                    + Ingredients
+                  </button>
+                  <div class="product__footer">
+                    <p class="product__price">8,35<sup>$</sup></p>
+                    <div class="product__counter">
+                      <button
+                        class="product__counter-btn product__counter-btn--outline"
+                        type="button"
+                      >
+                        −
+                      </button>
+                      <output class="product__count">1</output>
+                      <button class="product__counter-btn" type="button">
+                        +
+                      </button>
+                    </div>
+                  </div>
+                  <button class="product__btn" type="button">Order Now</button>
+                </article>
+              </li>
+              <li class="filter__item">
+                <article class="product">
+                  <img class="product__img" src="./images/img-03.png" alt="" />
+                  <h3 class="product__title text-h5">Venecia</h3>
+                  <p class="product__desc">
+                    Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                    meat...
+                  </p>
+                  <div class="product__sizes">
+                    <button class="product__size" type="button">22</button>
+                    <button class="product__size" type="button">28</button>
+                    <button class="product__size" type="button">33</button>
+                  </div>
+                  <button
+                    class="product__btn product__btn--outline"
+                    type="button"
+                  >
+                    + Ingredients
+                  </button>
+                  <div class="product__footer">
+                    <p class="product__price">7,35<sup>$</sup></p>
+                    <div class="product__counter">
+                      <button
+                        class="product__counter-btn product__counter-btn--outline"
+                        type="button"
+                      >
+                        −
+                      </button>
+                      <output class="product__count">1</output>
+                      <button class="product__counter-btn" type="button">
+                        +
+                      </button>
+                    </div>
+                  </div>
+                  <button class="product__btn" type="button">Order Now</button>
+                </article>
+              </li>
+              <li class="filter__item">
+                <article class="product">
+                  <img class="product__img" src="./images/img-04.png" alt="" />
+                  <h3 class="product__title text-h5">Meat</h3>
+                  <p class="product__desc">
+                    Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                    meat...
+                  </p>
+                  <div class="product__sizes">
+                    <button class="product__size" type="button">22</button>
+                    <button class="product__size" type="button">28</button>
+                    <button class="product__size" type="button">33</button>
+                  </div>
+                  <button
+                    class="product__btn product__btn--outline"
+                    type="button"
+                  >
+                    + Ingredients
+                  </button>
+                  <div class="product__footer">
+                    <p class="product__price">9,35<sup>$</sup></p>
+                    <div class="product__counter">
+                      <button
+                        class="product__counter-btn product__counter-btn--outline"
+                        type="button"
+                      >
+                        −
+                      </button>
+                      <output class="product__count">1</output>
+                      <button class="product__counter-btn" type="button">
+                        +
+                      </button>
+                    </div>
+                  </div>
+                  <button class="product__btn" type="button">Order Now</button>
+                </article>
+              </li>
+              <li class="filter__item">
+                <article class="product">
+                  <img class="product__img" src="./images/img-05.png" alt="" />
+                  <h3 class="product__title text-h5">Cheese</h3>
+                  <p class="product__desc">
+                    Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                    meat...
+                  </p>
+                  <div class="product__sizes">
+                    <button class="product__size" type="button">22</button>
+                    <button class="product__size" type="button">28</button>
+                    <button class="product__size" type="button">33</button>
+                  </div>
+                  <button
+                    class="product__btn product__btn--outline"
+                    type="button"
+                  >
+                    + Ingredients
+                  </button>
+                  <div class="product__footer">
+                    <p class="product__price">8,35<sup>$</sup></p>
+                    <div class="product__counter">
+                      <button
+                        class="product__counter-btn product__counter-btn--outline"
+                        type="button"
+                      >
+                        −
+                      </button>
+                      <output class="product__count">1</output>
+                      <button class="product__counter-btn" type="button">
+                        +
+                      </button>
+                    </div>
+                  </div>
+                  <button class="product__btn" type="button">Order Now</button>
+                </article>
+              </li>
+              <li class="filter__item filter__item--wide">
+                <div
+                  class="banner text-h2"
+                  style="background-image: url('./images/bg-01.jpg')"
+                >
+                  MOST POPULAR PIZZA
+                </div>
+              </li>
+              <li class="filter__item">
+                <article class="product">
+                  <img class="product__img" src="./images/img-06.png" alt="" />
+                  <h3 class="product__title text-h5">Argentina</h3>
+                  <p class="product__desc">
+                    Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                    meat...
+                  </p>
+                  <div class="product__sizes">
+                    <button class="product__size" type="button">22</button>
+                    <button class="product__size" type="button">28</button>
+                    <button class="product__size" type="button">33</button>
+                  </div>
+                  <button
+                    class="product__btn product__btn--outline"
+                    type="button"
+                  >
+                    + Ingredients
+                  </button>
+                  <div class="product__footer">
+                    <p class="product__price">7,35<sup>$</sup></p>
+                    <div class="product__counter">
+                      <button
+                        class="product__counter-btn product__counter-btn--outline"
+                        type="button"
+                      >
+                        −
+                      </button>
+                      <output class="product__count">1</output>
+                      <button class="product__counter-btn" type="button">
+                        +
+                      </button>
+                    </div>
+                  </div>
+                  <button class="product__btn" type="button">Order Now</button>
+                </article>
+              </li>
+              <li class="filter__item">
+                <article class="product">
+                  <img class="product__img" src="./images/img-07.png" alt="" />
+                  <h3 class="product__title text-h5">Gribnaya</h3>
+                  <p class="product__desc">
+                    Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                    meat...
+                  </p>
+                  <div class="product__sizes">
+                    <button class="product__size" type="button">22</button>
+                    <button class="product__size" type="button">28</button>
+                    <button class="product__size" type="button">33</button>
+                  </div>
+                  <button
+                    class="product__btn product__btn--outline"
+                    type="button"
+                  >
+                    + Ingredients
+                  </button>
+                  <div class="product__footer">
+                    <p class="product__price">6,35<sup>$</sup></p>
+                    <div class="product__counter">
+                      <button
+                        class="product__counter-btn product__counter-btn--outline"
+                        type="button"
+                      >
+                        −
+                      </button>
+                      <output class="product__count">1</output>
+                      <button class="product__counter-btn" type="button">
+                        +
+                      </button>
+                    </div>
+                  </div>
+                  <button class="product__btn" type="button">Order Now</button>
+                </article>
+              </li>
+              <li class="filter__item">
+                <article class="product">
+                  <img class="product__img" src="./images/img-08.png" alt="" />
+                  <h3 class="product__title text-h5">Tomato</h3>
+                  <p class="product__desc">
+                    Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                    meat...
+                  </p>
+                  <div class="product__sizes">
+                    <button class="product__size" type="button">22</button>
+                    <button class="product__size" type="button">28</button>
+                    <button class="product__size" type="button">33</button>
+                  </div>
+                  <button
+                    class="product__btn product__btn--outline"
+                    type="button"
+                  >
+                    + Ingredients
+                  </button>
+                  <div class="product__footer">
+                    <p class="product__price">7,35<sup>$</sup></p>
+                    <div class="product__counter">
+                      <button
+                        class="product__counter-btn product__counter-btn--outline"
+                        type="button"
+                      >
+                        −
+                      </button>
+                      <output class="product__count">1</output>
+                      <button class="product__counter-btn" type="button">
+                        +
+                      </button>
+                    </div>
+                  </div>
+                  <button class="product__btn" type="button">Order Now</button>
+                </article>
+              </li>
+              <li class="filter__item">
+                <article class="product">
+                  <img class="product__img" src="./images/img-09.png" alt="" />
+                  <h3 class="product__title text-h5">Italian x2</h3>
+                  <p class="product__desc">
+                    Filling: onion, potato, tomato, mushrooms, cheese, olives,
+                    meat...
+                  </p>
+                  <div class="product__sizes">
+                    <button class="product__size" type="button">22</button>
+                    <button class="product__size" type="button">28</button>
+                    <button class="product__size" type="button">33</button>
+                  </div>
+                  <button
+                    class="product__btn product__btn--outline"
+                    type="button"
+                  >
+                    + Ingredients
+                  </button>
+                  <div class="product__footer">
+                    <p class="product__price">8,35<sup>$</sup></p>
+                    <div class="product__counter">
+                      <button
+                        class="product__counter-btn product__counter-btn--outline"
+                        type="button"
+                      >
+                        −
+                      </button>
+                      <output class="product__count">1</output>
+                      <button class="product__counter-btn" type="button">
+                        +
+                      </button>
+                    </div>
+                  </div>
+                  <button class="product__btn" type="button">Order Now</button>
+                </article>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="events">
+        <div class="container">
+          <ul class="events-grid">
+            <li class="events-grid__item">
+              <div
+                class="event__decoration event__decoration--01 decoration"
+                style="background-image: url('./images/bg-02.jpg')"
+              >
+                <img
+                  class="decoration__ico decoration__ico--left-bottom"
+                  src="./images/decoration-03.png"
+                  alt=""
+                />
+                <div class="decoration__content">
+                  <h3 class="text-h5">HOW WE COOKING</h3>
+                  <a class="btn" href="#">More</a>
+                </div>
               </div>
-              <button class="btn" type="button">Order Now</button>
-            </article>
-          </li>
-          <li class="filter__item">
-            item 1
-          </li>
-          <li class="filter__item">
-            item 1
-          </li>
-          <li class="filter__item">
-            item 1
-          </li>
-          <li class="filter__item filter__item--wide">
-            item 1
-          </li>
-          <li class="filter__item">
-            item 1
-          </li>
-          <li class="filter__item">
-            item 1
-          </li>
-        </ul>
+            </li>
+            <li class="events-grid__item">
+              <div
+                class="event__decoration"
+                style="background-image: url('./images/bg-03.jpg')"
+              >
+                <div class="decoration__content">
+                  <h3 class="text-h5">OUR BLOG</h3>
+                  <a class="btn" href="#">More</a>
+                </div>
+              </div>
+            </li>
+            <li class="events-grid__item events-grid__item--heading">
+              <div class="event__decoration">
+                <div class="decoration__content">
+                  <h2 class="text-h1">Events</h2>
+                  <p>
+                    There are regular events in our pizzeria that will allow you
+                    to eat delicious food for a lower price!
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="events-grid__item events-grid__item--wide">
+              <div
+                class="event__decoration"
+                style="background-image: url('./images/bg-04.jpg')"
+              >
+                <div class="decoration__content">
+                  <h3 class="text-h5">TWO PIZZA FOR 1 PRICE</h3>
+                  <a class="btn" href="#">More</a>
+                </div>
+              </div>
+            </li>
+            <li class="events-grid__item events-grid__item--wide">
+              <div
+                class="event__decoration event__decoration--02 decoration"
+                style="background-image: url('./images/bg-05.jpg')"
+              >
+                <img
+                  class="decoration__ico decoration__ico--right-bottom"
+                  src="./images/decoration-04.png"
+                  alt=""
+                />
+                <div class="decoration__content">
+                  <h3 class="text-h5">KITCHEN TOUR</h3>
+                  <a class="btn" href="#">More</a>
+                </div>
+              </div>
+            </li>
+            <li class="events-grid__item">
+              <div
+                class="event__decoration event__decoration--03 decoration"
+                style="background-image: url('./images/bg-06.jpg')"
+              >
+                <img
+                  class="decoration__ico decoration__ico--left-bottom"
+                  src="./images/decoration-05.png"
+                  alt=""
+                />
+                <div class="decoration__content">
+                  <h3 class="text-h5">FREE COFFEE FOR 3 PIZZA</h3>
+                  <a class="btn" href="#">More</a>
+                </div>
+              </div>
+            </li>
+            <li class="events-grid__item">
+              <div
+                class="event__decoration"
+                style="background-image: url('./images/bg-07.jpg')"
+              >
+                <div class="decoration__content">
+                  <h3 class="text-h5">OUR INSTAGRAM</h3>
+                  <a class="btn" href="#">More</a>
+                </div>
+              </div>
+            </li>
+            <li class="events-grid__item">
+              <div
+                class="event__decoration"
+                style="background-image: url('./images/bg-08.jpg')"
+              >
+                <div class="decoration__content">
+                  <h3 class="text-h5">WHERE ARE YOU CHOOSE US?</h3>
+                  <a class="btn" href="#">More</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="about-us">
+        <div class="container">
+          <div class="about-us__columns columns" style="--_column-width: 565px">
+            <div class="columns__column">
+              <h2 class="text-h1">About us</h2>
+              <p>
+                In just a couple of years, we have opened 6 outlets in different
+                cities: Kazan, Chelyabinsk, Ufa, Samara, Izhevsk, and in the
+                future we plan to develop the network in other major cities of
+                Russia.
+              </p>
+              <div class="image-group">
+                <img src="./images/img-06.png" alt="">
+                <img src="./images/img-07.png" alt="">
+                <img src="./images/img-04.png" alt="">
+                <img src="./images/img-05.png" alt="">
+                <img src="./images/img-09.png" alt="">
+              </div>
+              <p>
+                The kitchen of each point is at least: 400-500 sq. m. meters,
+                hundreds of employees, smoothly performing work in order to
+                receive / prepare / form / deliver customer orders on time.
+              </p>
+            </div>
+            <div class="columns__column columns__column--width">
+              <div class="about-us__decoration decoration">
+                <img
+                  class="decoration__ico decoration__ico--right-top"
+                  src="./images/decoration-01.png"
+                  alt=""
+                />
+                <img
+                  class="decoration__ico decoration__ico--left-bottom"
+                  src="./images/decoration-02.png"
+                  alt=""
+                />
+                <div class="decoration__content">
+                  <img src="./images/img-10.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="footer">
+      <div class="container">
+        <h2>Contacts</h2>
+        <address>
+          <ul class="contacts-list bordered-list">
+            <li>
+              <a target="_blank" href="https://fillia911.github.io/portfolio/"
+                >Portfolio</a
+              >
+            </li>
+            <li>
+              <a target="_blank" href="https://github.com/Fillia911">GitHub</a>
+            </li>
+            <li>
+              <a
+                target="_blank"
+                href="https://www.linkedin.com/in/illia-bocharov-9318011b3/"
+                >LinkedIn</a
+              >
+            </li>
+            <li>
+              <a target="_blank" href="https://t.me/by_Fillia">Telegram</a>
+            </li>
+            <li>
+              <a href="tel:+380954092920">+38 (095) 409-29-20</a>
+            </li>
+          </ul>
+        </address>
       </div>
-    </div>
-  </section>
-</main>
-<footer id="footer">
-  <div class="container">
-    <h2>Contacts</h2>
-    <address>
-      <ul class="contacts-list bordered-list">
-        <li>
-          <a target="_blank" href="https://fillia911.github.io/portfolio/"
-          >Portfolio</a
-          >
-        </li>
-        <li>
-          <a target="_blank" href="https://github.com/Fillia911">GitHub</a>
-        </li>
-        <li>
-          <a
-          target="_blank"
-          href="https://www.linkedin.com/in/illia-bocharov-9318011b3/"
-          >LinkedIn</a
-          >
-        </li>
-        <li>
-          <a target="_blank" href="https://t.me/by_Fillia">Telegram</a>
-        </li>
-        <li>
-          <a href="tel:+380954092920">+38 (095) 409-29-20</a>
-        </li>
-      </ul>
-    </address>
-  </div>
-</footer>
-</body>
+    </footer>
+  </body>
 </html>

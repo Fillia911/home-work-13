@@ -37,9 +37,11 @@
         text-decoration: none;
 
         &::before {
-          @include gradient-hover;
-          @include transition(--c1, --c2, opacity);
+          @include transition(opacity);
           @include size(6px);
+
+          --c1: inherit;
+          --c2: inherit;
 
           content: '';
           position: absolute;
@@ -47,14 +49,12 @@
           left: 50%;
           translate: -50% calc(-50% + 1ch + 10px);
           border-radius: 50%;
+          background: $gradient;
           opacity: 0;
         }
 
         &:hover,
         &:focus-visible {
-          --c1: #{$orange400};
-          --c2: #{$orange500};
-
           &::before {
             opacity: 1;
           }

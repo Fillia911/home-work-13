@@ -18,48 +18,7 @@
   }
 
   &--outline {
-    position: relative;
-    isolation: isolate;
-    background: none;
-    color: $orange400;
-
-    @include transition(--c1, --c2, color);
-
-    &::before,
-    &::after {
-      --c1: inherit;
-      --c2: inherit;
-
-      content: '';
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      border-radius: inherit;
-      background: $gradient;
-    }
-
-    &::before {
-      padding: 2px;
-      mask:
-        linear-gradient(#000 0 0) content-box,
-        linear-gradient(#000 0 0);
-      mask-composite: exclude;
-    }
-
-    &::after {
-      @include transition(opacity);
-
-      opacity: 0;
-    }
-
-    &:hover,
-    &:focus-visible {
-      color: $white;
-
-      &::after {
-        opacity: 1;
-      }
-    }
+    @include gradient-border;
   }
 }
 

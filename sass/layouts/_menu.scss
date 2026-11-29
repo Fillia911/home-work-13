@@ -1,35 +1,60 @@
 @use '../utils' as *;
 
+.menu {
+  padding-bottom: 80px;
+}
+
 .filter {
-  
   &__list {
     @include list-reset;
-    
+
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    
+    gap: 12px 15px;
+    margin-bottom: 25px;
+
     @include desktop {
-      grid-template-columns: unset;
+      grid-template-columns: none;
+      grid-auto-columns: 1fr;
       grid-auto-flow: column;
+      gap: 25px;
+      margin-bottom: 60px;
     }
   }
-  
+
+  &__btn {
+    @include box-shadow(#FF6B00, 0.06);
+    @extend %gradient-control;
+    @include font-size(12px, 20px);
+
+    --c1: #{$brown800};
+    --c2: #{$brown800};
+
+    width: 100%;
+    padding: 10px 5px;
+    border-radius: 999px;
+    font-weight: 500;
+    line-height: 1;
+
+    @include desktop {
+      padding: 22px 10px;
+    }
+  }
+
   &__content {
     @include list-reset;
-    
+
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 25px 15px;
-    
+
     @include desktop {
       grid-template-columns: repeat(4, 1fr);
       gap: 55px 20px;
     }
   }
-  
+
   &__item {
-    
     &--wide {
       grid-column: 1 / -1;
     }
@@ -37,59 +62,187 @@
 }
 
 .product {
-  // border: 1px solid #ccc;
+  @include font-size(9px, 14px);
+
+  --overlap: 30px;
+
+  height: calc(100% - var(--overlap));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: var(--overlap);
+  padding: 0 15px 15px;
   background: $brown800;
-  padding: 0 15px 15px 15px;
   border-radius: $radius-mob;
-  display: grid;
-  justify-items: center;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px 15px;
-  
+
   @include desktop {
-    padding: 0 25px 25px 25px;
+    --overlap: 60px;
+
+    gap: 20px;
+    padding: 0 25px 25px;
     border-radius: $radius-desk;
   }
 
   & > * {
-    grid-column: 1 / -1;
+    width: 100%;
     max-width: 120px;
+    margin: 0;
 
     @include desktop {
       max-width: 195px;
     }
   }
-  
+
   &__img {
-    width: 68%;
-    margin-inline: auto;
+    @include box-shadow(#FF8A00, 0.18);
+
+    width: 65%;
+    margin-top: calc(var(--overlap) * -1);
   }
 
   &__title {
     font-weight: 500;
     text-align: center;
-    margin: 0;
   }
 
   &__desc {
-    @include font-size(9px, 14px);
-
     max-width: unset;
-    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
-  
+
   &__sizes {
-    border: none;
-    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    column-gap: 5px;
+  }
+
+  &__size {
+    @extend %gradient-control;
+    @include gradient-border(1px);
+    @include size(24px);
+
+    --c1: #{$gray};
+    --c2: #{$gray};
+
+    display: grid;
+    place-items: center;
     padding: 0;
+    border-radius: 50%;
+    line-height: 1;
+
+    @include desktop {
+      @include size(40px);
+    }
+  }
+
+  &__btn {
+    @extend %gradient-control;
+    @include font-size(10px, 16px);
+
+    padding: 10px;
+    border-radius: 999px;
+    font-weight: 500;
+    line-height: 1;
+    text-align: center;
+
+    @include desktop {
+      padding: 14px 15px;
+    }
+
+    &--outline {
+      @include gradient-border;
+
+      padding-block: 6px;
+
+      @include desktop {
+        padding-block: 12px;
+      }
+    }
+  }
+
+  &__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+    column-gap: 15px;
   }
 
   &__price {
-    grid-column: unset;
+    @include font-size(16px, 25px);
+
     margin: 0;
+    line-height: 1;
+    color: $white;
+
+    sup {
+      font-size: 0.55em;
+    }
   }
-  
+
   &__counter {
-    grid-column: unset;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    @include desktop {
+      gap: 10px;
+    }
+  }
+
+  &__counter-btn {
+    @extend %gradient-control;
+    @include size(12px);
+
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border-radius: 50%;
+    font-size: 10px;
+    line-height: 1;
+
+    @include desktop {
+      @include size(20px);
+
+      font-size: 14px;
+    }
+
+    &--outline {
+      @include gradient-border(1px);
+
+      --c1: #{$gray};
+      --c2: #{$gray};
+    }
+  }
+
+  &__count {
+    @include font-size(14px, 22px);
+
+    min-width: 1ch;
+    line-height: 1;
+    text-align: center;
+  }
+}
+
+.banner {
+  background-color: $brown800;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 175px;
+  padding: 30px;
+  display: grid;
+  place-items: center;
+  font-weight: 500;
+  color: $white;
+  border-radius: $radius-mob;
+
+  @include desktop {
+    min-height: 285px;
+    border-radius: $radius-desk;
   }
 }

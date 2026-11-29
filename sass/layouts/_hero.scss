@@ -1,6 +1,12 @@
 @use '../utils' as *;
 
 .hero {
+  padding-bottom: 70px;
+
+  @include desktop {
+    padding-bottom: 115px;
+  }
+
   &__columns {
     .columns__column:first-child {
       max-width: 540px;
@@ -11,12 +17,6 @@
       @include desktop {
         display: block;
         order: unset;
-      }
-    }
-
-    .columns__column:last-child {
-      @include desktop {
-        margin-right: -100px;
       }
     }
   }
@@ -32,6 +32,41 @@
   }
 
   &__decoration {
+    max-width: 245px;
+    margin-inline: auto;
+    @include desktop {
+      max-width: unset;
+      margin: 0;
+    }
+
+    .decoration__ico {
+      &--right-top {
+        --horizontal-offset: -45px;
+        --vertical-offset: -20px;
+
+        width: 100px;
+        @include desktop {
+          --horizontal-offset: -85px;
+          --vertical-offset: -40px;
+
+          width: 185px;
+        }
+      }
+
+      &--left-bottom {
+        --horizontal-offset: -30px;
+        --vertical-offset: -30px;
+
+        width: 100px;
+        @include desktop {
+          --horizontal-offset: -110px;
+          --vertical-offset: -70px;
+
+          width: 180px;
+        }
+      }
+    }
+
     .decoration__content {
       @include box-shadow(#ff4e15, 0.3);
     }
@@ -52,6 +87,8 @@
   }
 
   &__holder {
+    @include box-shadow(#ff4e15, 0.1);
+
     position: relative;
     aspect-ratio: 1.395;
     border-radius: calc($radius-mob / 2);

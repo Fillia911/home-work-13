@@ -37,8 +37,8 @@
 }
 
 // box-shadow
-@mixin box-shadow($color: $orange400, $opacity: .3) {
-  box-shadow: 0 4px 30px rgba($color, $opacity);
+@mixin box-shadow($color: $orange400, $opacity: 0.3) {
+  filter: drop-shadow(0 4px 30px rgba($color, $opacity));
 }
 
 // gradient
@@ -46,6 +46,7 @@
   @include transition(--c1, --c2);
 
   background: $gradient;
+  color: $white;
 
   @if $trigger {
     #{$trigger}:hover &,
@@ -54,7 +55,6 @@
       --c2: #{$purple500};
     }
   } @else {
-
     &:hover,
     &:focus-visible {
       --c1: #{$blue400};
@@ -69,4 +69,49 @@
 
   background-clip: text;
   color: transparent;
+}
+
+// gradient border
+@mixin gradient-border($width: 2px) {
+  @include gradient-text;
+  @include transition(--c1, --c2, color);
+
+  position: relative;
+  isolation: isolate;
+
+  &::before,
+  &::after {
+    --c1: inherit;
+    --c2: inherit;
+
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: $gradient;
+  }
+
+  &::before {
+    padding: $width;
+    mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    mask-composite: exclude;
+  }
+
+  &::after {
+    @include transition(opacity);
+
+    opacity: 0;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: $white;
+
+    &::after {
+      opacity: 1;
+    }
+  }
 }
