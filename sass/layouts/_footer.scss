@@ -1,0 +1,127 @@
+@use '../utils' as *;
+
+.footer {
+  padding: 35px 0 45px;
+  background: rgba($black, 0.35);
+
+  @include desktop {
+    padding: 70px 0 55px;
+  }
+
+  &__top {
+    display: grid;
+    gap: 45px;
+
+    @include desktop {
+      grid-template-columns: 228px 1fr;
+      align-items: start;
+    }
+  }
+
+  &__logo {
+    @include font-size(24px, 30px);
+
+    justify-self: start;
+  }
+
+  &__menu {
+    @include list-reset;
+
+    display: grid;
+    grid-template-columns: 133px 1fr;
+    gap: 22px 0;
+
+    @include desktop {
+      grid-template-columns: 218px 256px 193px 1fr;
+      gap: 0;
+    }
+  }
+
+  &__title {
+    @include font-size(15px, 20px);
+
+    margin-bottom: 8px;
+    font-weight: 400;
+    color: $gray;
+  }
+
+  &__links {
+    @include list-reset;
+    @include font-size(13px, 17px);
+
+    display: grid;
+    gap: 5px;
+    font-weight: 500;
+
+    a {
+      @include transition(color);
+
+      color: rgba($gray, 0.5);
+      text-decoration: none;
+
+      &:hover,
+      &:focus-visible {
+        color: $gray;
+      }
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 15px;
+    margin-top: 55px;
+
+    @include desktop {
+      margin-top: 100px;
+    }
+  }
+
+  &__phone {
+    @include gradient-text;
+    @include font-size(14px, 20px);
+
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  &__socials {
+    @include list-reset;
+
+    display: flex;
+    column-gap: 3px;
+
+    @include desktop {
+      column-gap: 5px;
+    }
+  }
+
+  &__social {
+    @include transition(color);
+    @include size(28px);
+
+    display: block;
+    color: $orange400;
+
+    @include desktop {
+      @include size(35px);
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: $orange500;
+    }
+  }
+
+  &__social-ico {
+    @include size(100%);
+
+    display: block;
+
+    // facebook symbol has no inner padding in its viewBox, so it looks bigger
+    &--small {
+      scale: 0.75;
+    }
+  }
+}

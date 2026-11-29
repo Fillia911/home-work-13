@@ -17,17 +17,21 @@ h4,
 h5,
 h6 {
   margin: 0 0 30px;
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.1;
   color: $white;
 }
 
 h1, .text-h1 {
   @include font-size(48px, 70px);
+
+  font-weight: 800;
 }
 
 h2, .text-h2 {
   @include font-size(26px, 44px);
+
+  font-weight: 800;
 }
 
 h3, .text-h3 {

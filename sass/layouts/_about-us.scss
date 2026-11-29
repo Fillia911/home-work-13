@@ -10,10 +10,16 @@
   &__columns {
     .columns__column:first-child {
       max-width: 490px;
+      order: 1;
+
+      @include desktop {
+        order: unset;
+      }
     }
   }
 
   &__decoration {
+    width: 70%;
     max-width: 255px;
     margin-inline: auto;
     @include desktop {

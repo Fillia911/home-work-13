@@ -71,6 +71,7 @@
   
   .decoration__content {
     border-radius: 0;
+    width: 100%;
     max-width: 205px;
   }
   
@@ -79,6 +80,17 @@
     
     @include desktop {
       display: block;
+    }
+  }
+
+  .btn {
+    @include font-size(10px, 16px);
+
+    padding-block: 7px;
+    font-weight: 400;
+
+    @include desktop {
+      padding-block: 11px;
     }
   }
   
