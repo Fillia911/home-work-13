@@ -35,6 +35,7 @@
     width: 70%;
     max-width: 245px;
     margin-inline: auto;
+
     @include desktop {
       max-width: unset;
       margin: 0;
@@ -46,6 +47,7 @@
         --vertical-offset: -20px;
 
         width: 100px;
+
         @include desktop {
           --horizontal-offset: -85px;
           --vertical-offset: -40px;
@@ -59,6 +61,7 @@
         --vertical-offset: -30px;
 
         width: 100px;
+
         @include desktop {
           --horizontal-offset: -110px;
           --vertical-offset: -70px;
@@ -122,7 +125,6 @@
     top: 50%;
     left: 50%;
     translate: -50% -50%;
-    border: none;
     border-radius: 50%;
     z-index: 20;
     overflow: hidden;

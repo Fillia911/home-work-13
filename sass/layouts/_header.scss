@@ -31,7 +31,6 @@
         --c1: #{$gray};
         --c2: #{$gray};
 
-        position: relative;
         display: block;
         padding: 60px 15px;
         text-decoration: none;
@@ -39,9 +38,6 @@
         &::before {
           @include transition(opacity);
           @include size(6px);
-
-          --c1: inherit;
-          --c2: inherit;
 
           content: '';
           position: absolute;
@@ -126,7 +122,6 @@
     @include size(100%, 2px);
     @include gradient('fill', $trigger: '.opener');
 
-    position: relative;
     display: block;
     border-radius: 5px;
 

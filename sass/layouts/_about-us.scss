@@ -22,6 +22,7 @@
     width: 70%;
     max-width: 255px;
     margin-inline: auto;
+
     @include desktop {
       max-width: unset;
       margin: 0;
@@ -33,6 +34,7 @@
         --vertical-offset: -20px;
 
         width: 100px;
+
         @include desktop {
           --horizontal-offset: -85px;
           --vertical-offset: -40px;
@@ -46,6 +48,7 @@
         --vertical-offset: -30px;
 
         width: 100px;
+
         @include desktop {
           --horizontal-offset: -110px;
           --vertical-offset: -65px;

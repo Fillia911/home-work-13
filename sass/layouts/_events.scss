@@ -10,21 +10,21 @@
 
 .events-grid {
   @include list-reset;
-  
+
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 10px;
-  
+
   @include desktop {
     grid-template-columns: repeat(6, 1fr);
     gap: 25px;
   }
-  
+
   &__item {
     @include desktop {
       grid-column: span 2;
     }
-    
+
     &--heading {
       order: -1;
       grid-column: span 2;
@@ -32,7 +32,7 @@
         order: 0;
       }
     }
-    
+
     &--wide {
       @include desktop {
         grid-column: span 3;
@@ -52,32 +52,32 @@
   display: flex;
   align-items: flex-end;
   border-radius: $radius-mob;
-  
+
   @include desktop {
     min-height: 260px;
     padding: 40px 25px;
     border-radius: $radius-desk;
   }
-  
+
   &:not([style*="background-image"]) {
     background-color: unset;
     padding: 0;
     text-align: right;
-    
+
     .decoration__content {
       max-width: unset;
     }
   }
-  
+
   .decoration__content {
     border-radius: 0;
     width: 100%;
     max-width: 205px;
   }
-  
+
   .decoration__ico {
     display: none;
-    
+
     @include desktop {
       display: block;
     }
@@ -93,29 +93,26 @@
       padding-block: 11px;
     }
   }
-  
+
   &--01 {
-    
     .decoration__ico {
       --horizontal-offset: -105px;
       --vertical-offset: -85px;
-      
+
       width: 155px;
     }
   }
-  
+
   &--02 {
-    
     .decoration__ico {
       --horizontal-offset: -85px;
       --vertical-offset: 30px;
-      
+
       width: 165px;
     }
   }
-  
+
   &--03 {
-    
     .decoration__ico {
       --horizontal-offset: -85px;
       --vertical-offset: -40px;

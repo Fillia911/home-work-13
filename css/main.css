@@ -16,17 +16,16 @@
   border: none;
   isolation: isolate;
   cursor: pointer;
+  background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
+  color: #fff;
 }
 .filter__btn:hover, .cart:hover, .btn:hover, .filter__btn:focus-visible, .cart:focus-visible, .btn:focus-visible {
   --c1: #b66801;
   --c2: #a42900;
 }
 .filter__btn, .cart, .btn {
-  background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
-  color: #fff;
   display: block;
   font-family: inherit;
-  color: #fff;
   text-decoration: none;
 }
 
@@ -198,12 +197,6 @@ img {
   border: none;
   isolation: isolate;
   cursor: pointer;
-}
-.btn--outline:hover, .btn--outline:focus-visible {
-  --c1: #b66801;
-  --c2: #a42900;
-}
-.btn--outline {
   background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
   background-clip: text;
   color: transparent;
@@ -215,9 +208,6 @@ img {
   z-index: -1;
   border-radius: inherit;
   background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
-  transition-property: --c1, --c2;
-  transition-duration: 0.3s;
-  transition-timing-function: ease-in-out;
 }
 .btn--outline::before {
   padding: 2px;
@@ -225,12 +215,14 @@ img {
   mask-composite: exclude;
 }
 .btn--outline::after {
-  transition-property: --c1, --c2, opacity;
+  transition-property: opacity;
   transition-duration: 0.3s;
   transition-timing-function: ease-in-out;
   opacity: 0;
 }
 .btn--outline:hover, .btn--outline:focus-visible {
+  --c1: #b66801;
+  --c2: #a42900;
   color: #fff;
 }
 .btn--outline:hover::after, .btn--outline:focus-visible::after {
@@ -279,15 +271,15 @@ img {
   border: none;
   isolation: isolate;
   cursor: pointer;
+  background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
+  background-clip: text;
+  color: transparent;
 }
 .logo:hover, .logo:focus-visible {
   --c1: #b66801;
   --c2: #a42900;
 }
 .logo {
-  background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
-  background-clip: text;
-  color: transparent;
   font-size: 24px;
 }
 @media (width >= 1510px) {
@@ -425,18 +417,17 @@ img {
     border: none;
     isolation: isolate;
     cursor: pointer;
+    background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
+    background-clip: text;
+    color: transparent;
   }
   .header__menu a:hover, .header__menu a:focus-visible {
     --c1: #b66801;
     --c2: #a42900;
   }
   .header__menu a {
-    background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
-    background-clip: text;
-    color: transparent;
     --c1: #a3a3a3;
     --c2: #a3a3a3;
-    position: relative;
     display: block;
     padding: 60px 15px;
     text-decoration: none;
@@ -447,8 +438,6 @@ img {
     transition-timing-function: ease-in-out;
     width: 6px;
     height: 6px;
-    --c1: inherit;
-    --c2: inherit;
     content: "";
     position: absolute;
     top: 50%;
@@ -530,15 +519,14 @@ nav:has(.header__menu) {
   border: none;
   isolation: isolate;
   cursor: pointer;
+  background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
+  color: #fff;
 }
-.opener:hover .opener__line, .opener__line:focus-visible {
+.opener:is(:hover, :focus-visible) .opener__line {
   --c1: #b66801;
   --c2: #a42900;
 }
 .opener__line {
-  background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
-  color: #fff;
-  position: relative;
   display: block;
   border-radius: 5px;
 }
@@ -670,14 +658,14 @@ nav:has(.header__menu) {
   border: none;
   isolation: isolate;
   cursor: pointer;
+  background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
+  color: #fff;
 }
-.video__holder:hover .video__play, .video__play:focus-visible {
+.video__holder:is(:hover, :focus-visible) .video__play {
   --c1: #b66801;
   --c2: #a42900;
 }
 .video__play {
-  background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
-  color: #fff;
   transition-property: --c1, --c2, scale;
   transition-duration: 0.3s;
   transition-timing-function: ease-in-out;
@@ -688,7 +676,6 @@ nav:has(.header__menu) {
   top: 50%;
   left: 50%;
   translate: -50% -50%;
-  border: none;
   border-radius: 50%;
   z-index: 20;
   overflow: hidden;
@@ -838,12 +825,6 @@ nav:has(.header__menu) {
   border: none;
   isolation: isolate;
   cursor: pointer;
-}
-.product__size:hover, .product__size:focus-visible {
-  --c1: #b66801;
-  --c2: #a42900;
-}
-.product__size {
   background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
   background-clip: text;
   color: transparent;
@@ -855,9 +836,6 @@ nav:has(.header__menu) {
   z-index: -1;
   border-radius: inherit;
   background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
-  transition-property: --c1, --c2;
-  transition-duration: 0.3s;
-  transition-timing-function: ease-in-out;
 }
 .product__size::before {
   padding: 1px;
@@ -865,12 +843,14 @@ nav:has(.header__menu) {
   mask-composite: exclude;
 }
 .product__size::after {
-  transition-property: --c1, --c2, opacity;
+  transition-property: opacity;
   transition-duration: 0.3s;
   transition-timing-function: ease-in-out;
   opacity: 0;
 }
 .product__size:hover, .product__size:focus-visible {
+  --c1: #b66801;
+  --c2: #a42900;
   color: #fff;
 }
 .product__size:hover::after, .product__size:focus-visible::after {
@@ -894,11 +874,28 @@ nav:has(.header__menu) {
   }
 }
 .product__btn {
+  font-size: 11px;
+}
+@media (width >= 1510px) {
+  .product__btn {
+    font-size: 18px;
+  }
+}
+.product__btn {
   padding: 8px 10px;
+  font-weight: 400;
 }
 @media (width >= 1510px) {
   .product__btn {
     padding: 14px 15px;
+  }
+}
+.product__btn.btn--outline {
+  font-size: 10px;
+}
+@media (width >= 1510px) {
+  .product__btn.btn--outline {
+    font-size: 16px;
   }
 }
 .product__btn.btn--outline {
@@ -967,12 +964,6 @@ nav:has(.header__menu) {
   border: none;
   isolation: isolate;
   cursor: pointer;
-}
-.product__counter-btn.btn--outline:hover, .product__counter-btn.btn--outline:focus-visible {
-  --c1: #b66801;
-  --c2: #a42900;
-}
-.product__counter-btn.btn--outline {
   background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
   background-clip: text;
   color: transparent;
@@ -984,9 +975,6 @@ nav:has(.header__menu) {
   z-index: -1;
   border-radius: inherit;
   background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
-  transition-property: --c1, --c2;
-  transition-duration: 0.3s;
-  transition-timing-function: ease-in-out;
 }
 .product__counter-btn.btn--outline::before {
   padding: 1px;
@@ -994,12 +982,14 @@ nav:has(.header__menu) {
   mask-composite: exclude;
 }
 .product__counter-btn.btn--outline::after {
-  transition-property: --c1, --c2, opacity;
+  transition-property: opacity;
   transition-duration: 0.3s;
   transition-timing-function: ease-in-out;
   opacity: 0;
 }
 .product__counter-btn.btn--outline:hover, .product__counter-btn.btn--outline:focus-visible {
+  --c1: #b66801;
+  --c2: #a42900;
   color: #fff;
 }
 .product__counter-btn.btn--outline:hover::after, .product__counter-btn.btn--outline:focus-visible::after {
@@ -1318,15 +1308,15 @@ nav:has(.header__menu) {
   border: none;
   isolation: isolate;
   cursor: pointer;
+  background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
+  background-clip: text;
+  color: transparent;
 }
 .footer__phone:hover, .footer__phone:focus-visible {
   --c1: #b66801;
   --c2: #a42900;
 }
 .footer__phone {
-  background: linear-gradient(130.845deg, var(--c1) 12.12%, var(--c2) 86.72%);
-  background-clip: text;
-  color: transparent;
   font-size: 14px;
 }
 @media (width >= 1510px) {

@@ -139,13 +139,18 @@
   }
 
   &__btn {
+    @include font-size(11px, 18px);
+
     padding: 8px 10px;
+    font-weight: 400;
 
     @include desktop {
       padding: 14px 15px;
     }
 
     &.btn--outline {
+      @include font-size(10px, 16px);
+
       padding-block: 7px;
 
       @include desktop {

@@ -43,6 +43,16 @@
 
 // gradient
 @mixin gradient($variant: 'outline', $width: 2px, $trigger: null) {
+  @if $variant != 'outline' and $variant != 'text' and $variant != 'fill' {
+    @error "gradient(): unknown variant '#{$variant}'";
+  }
+
+  $hover: '&:hover, &:focus-visible';
+
+  @if $trigger {
+    $hover: '#{$trigger}:is(:hover, :focus-visible) &';
+  }
+
   @include transition(--c1, --c2, color);
 
   position: relative;
@@ -50,21 +60,10 @@
   isolation: isolate;
   cursor: pointer;
 
-  @if $trigger {
-    #{$trigger}:hover &,
-    &:focus-visible {
-      --c1: #{$orange700};
-      --c2: #{$orange800};
-    }
+  @if $variant == 'fill' {
+    background: $gradient;
+    color: $white;
   } @else {
-    &:hover,
-    &:focus-visible {
-      --c1: #{$orange700};
-      --c2: #{$orange800};
-    }
-  }
-
-  @if $variant == 'outline' or $variant == 'text' {
     background: $gradient;
     background-clip: text;
     color: transparent;
@@ -79,7 +78,6 @@
       z-index: -1;
       border-radius: inherit;
       background: $gradient;
-      @include transition(--c1, --c2);
     }
 
     &::before {
@@ -91,31 +89,22 @@
     }
 
     &::after {
-      @include transition(--c1, --c2, opacity);
+      @include transition(opacity);
+
       opacity: 0;
     }
+  }
 
-    @if $trigger {
-      #{$trigger}:hover &,
-      &:focus-visible {
-        color: $white;
+  #{$hover} {
+    --c1: #{$orange700};
+    --c2: #{$orange800};
 
-        &::after {
-          opacity: 1;
-        }
-      }
-    } @else {
-      &:hover,
-      &:focus-visible {
-        color: $white;
+    @if $variant == 'outline' {
+      color: $white;
 
-        &::after {
-          opacity: 1;
-        }
+      &::after {
+        opacity: 1;
       }
     }
-  } @else if $variant == 'fill' {
-    background: $gradient;
-    color: $white;
   }
 }
