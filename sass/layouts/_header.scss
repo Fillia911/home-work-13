@@ -76,6 +76,13 @@
     column-gap: 25px;
   }
 
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 25px;
+  }
+
   &__hide-mob {
     display: none;
 
@@ -86,7 +93,7 @@
 
   &__hide-desk {
     @include desktop {
-      display: none;
+      display: none !important;
     }
   }
 }
@@ -95,6 +102,7 @@
   @extend %button;
   @include size(30px);
 
+  flex-shrink: 0;
   padding: 7px;
   border-radius: 50%;
 

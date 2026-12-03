@@ -24,6 +24,7 @@
     margin-inline: auto;
 
     @include desktop {
+      width: auto;
       max-width: unset;
       margin: 0;
     }
