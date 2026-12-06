@@ -8,14 +8,20 @@
   }
 
   &__columns {
-    .columns__column:first-child {
-      max-width: 490px;
-      order: 1;
+    .columns__column {
+      &--left {
+        max-width: 490px;
+      }
 
-      @include desktop {
-        order: unset;
+      &--right {
+        max-width: 565px;
       }
     }
+  }
+
+  &__paragraph,
+  &__image-group {
+    margin-bottom: 40px;
   }
 
   &__decoration {

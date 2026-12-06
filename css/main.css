@@ -297,7 +297,6 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-block: 40px;
 }
 .image-group img {
   filter: drop-shadow(0 4px 30px rgba(0, 0, 0, 0.9));
@@ -305,6 +304,7 @@ img {
   flex: 1 1 0;
   min-width: 0;
   height: auto;
+  margin-top: 5%;
 }
 .image-group img:nth-child(even) {
   margin: -5% -15% 0 -15%;
@@ -328,15 +328,6 @@ img {
 @media (width >= 1510px) {
   .columns > .columns__column {
     width: calc((100% - var(--_gap)) / 2);
-  }
-}
-.columns[style*="--_column-width"] > :not(.columns__column--width) {
-  flex: 1;
-  width: auto;
-}
-@media (width >= 1510px) {
-  .columns[style*="--_column-width"] > .columns__column--width {
-    width: calc(var(--_column-width) * 100% / 1255px);
   }
 }
 
@@ -557,26 +548,19 @@ nav:has(.header__menu) {
     padding-bottom: 115px;
   }
 }
-.hero__columns .columns__column:first-child {
+.hero__columns .columns__column--left {
   max-width: 540px;
-  display: flex;
-  flex-direction: column;
-  order: 1;
 }
-@media (width >= 1510px) {
-  .hero__columns .columns__column:first-child {
-    display: block;
-    order: unset;
-  }
+.hero__columns .columns__column--right {
+  max-width: 455px;
 }
 .hero__video {
   order: 1;
-  margin-top: 30px;
+  margin-bottom: 60px;
 }
 @media (width >= 1510px) {
   .hero__video {
     order: unset;
-    margin-block: 0;
   }
 }
 .hero__decoration {
@@ -617,11 +601,6 @@ nav:has(.header__menu) {
 }
 .hero__decoration .decoration__content {
   filter: drop-shadow(0 4px 30px rgba(255, 78, 21, 0.3));
-}
-@media (width >= 1510px) {
-  .hero__btns {
-    margin-top: 60px;
-  }
 }
 
 .video {
@@ -1032,6 +1011,7 @@ nav:has(.header__menu) {
 
 .banner {
   background-color: #210A01;
+  background-image: url("../../images/bg-01.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -1148,20 +1128,41 @@ nav:has(.header__menu) {
     grid-column: span 3;
   }
 }
-.events-group__item--01 .decoration__ico {
+.events-group__item:nth-child(1) {
+  background-image: url("../../images/bg-02.jpg");
+}
+.events-group__item:nth-child(1) .decoration__ico {
   --horizontal-offset: -105px;
   --vertical-offset: -85px;
   width: 155px;
 }
-.events-group__item--02 .decoration__ico {
+.events-group__item:nth-child(2) {
+  background-image: url("../../images/bg-03.jpg");
+}
+.events-group__item:nth-child(4) {
+  background-image: url("../../images/bg-04.jpg");
+}
+.events-group__item:nth-child(5) {
+  background-image: url("../../images/bg-05.jpg");
+}
+.events-group__item:nth-child(5) .decoration__ico {
   --horizontal-offset: -85px;
   --vertical-offset: 30px;
   width: 165px;
 }
-.events-group__item--03 .decoration__ico {
+.events-group__item:nth-child(6) {
+  background-image: url("../../images/bg-06.jpg");
+}
+.events-group__item:nth-child(6) .decoration__ico {
   --horizontal-offset: -85px;
   --vertical-offset: -40px;
   width: 140px;
+}
+.events-group__item:nth-child(7) {
+  background-image: url("../../images/bg-07.jpg");
+}
+.events-group__item:nth-child(8) {
+  background-image: url("../../images/bg-08.jpg");
 }
 
 .about-us {
@@ -1172,14 +1173,14 @@ nav:has(.header__menu) {
     padding-bottom: 120px;
   }
 }
-.about-us__columns .columns__column:first-child {
+.about-us__columns .columns__column--left {
   max-width: 490px;
-  order: 1;
 }
-@media (width >= 1510px) {
-  .about-us__columns .columns__column:first-child {
-    order: unset;
-  }
+.about-us__columns .columns__column--right {
+  max-width: 565px;
+}
+.about-us__paragraph, .about-us__image-group {
+  margin-bottom: 40px;
 }
 .about-us__decoration {
   width: 70%;
@@ -1233,11 +1234,13 @@ nav:has(.header__menu) {
 .footer__top {
   display: grid;
   gap: 45px;
+  margin-bottom: 55px;
 }
 @media (width >= 1510px) {
   .footer__top {
     grid-template-columns: 228px 1fr;
     align-items: start;
+    margin-bottom: 100px;
   }
 }
 .footer__logo {
@@ -1309,12 +1312,6 @@ nav:has(.header__menu) {
   align-items: center;
   justify-content: space-between;
   column-gap: 15px;
-  margin-top: 55px;
-}
-@media (width >= 1510px) {
-  .footer__bottom {
-    margin-top: 100px;
-  }
 }
 .footer__phone {
   transition-property: --c1, --c2, color;
