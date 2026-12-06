@@ -82,7 +82,7 @@
     }
     
     &:nth-child(1) {
-      background-image: url('../../images/bg-02.jpg');
+      background-image: url('../images/bg-02.jpg');
       .decoration__ico {
         --horizontal-offset: -105px;
         --vertical-offset: -85px;
@@ -92,15 +92,15 @@
     }
     
     &:nth-child(2) {
-      background-image: url('../../images/bg-03.jpg');
+      background-image: url('../images/bg-03.jpg');
     }
     
     &:nth-child(4) {
-      background-image: url('../../images/bg-04.jpg');
+      background-image: url('../images/bg-04.jpg');
     }
     
     &:nth-child(5) {
-      background-image: url('../../images/bg-05.jpg');
+      background-image: url('../images/bg-05.jpg');
       .decoration__ico {
         --horizontal-offset: -85px;
         --vertical-offset: 30px;
@@ -110,7 +110,7 @@
     }
     
     &:nth-child(6) {
-      background-image: url('../../images/bg-06.jpg');
+      background-image: url('../images/bg-06.jpg');
       .decoration__ico {
         --horizontal-offset: -85px;
         --vertical-offset: -40px;
@@ -120,11 +120,11 @@
     }
 
     &:nth-child(7) {
-      background-image: url('../../images/bg-07.jpg');
+      background-image: url('../images/bg-07.jpg');
     }
 
     &:nth-child(8) {
-      background-image: url('../../images/bg-08.jpg');
+      background-image: url('../images/bg-08.jpg');
     }
   }
 }
