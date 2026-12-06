@@ -1011,7 +1011,7 @@ nav:has(.header__menu) {
 
 .banner {
   background-color: #210A01;
-  background-image: url("../../images/bg-01.jpg");
+  background-image: url("../images/bg-01.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -1129,7 +1129,7 @@ nav:has(.header__menu) {
   }
 }
 .events-group__item:nth-child(1) {
-  background-image: url("../../images/bg-02.jpg");
+  background-image: url("../images/bg-02.jpg");
 }
 .events-group__item:nth-child(1) .decoration__ico {
   --horizontal-offset: -105px;
@@ -1137,13 +1137,13 @@ nav:has(.header__menu) {
   width: 155px;
 }
 .events-group__item:nth-child(2) {
-  background-image: url("../../images/bg-03.jpg");
+  background-image: url("../images/bg-03.jpg");
 }
 .events-group__item:nth-child(4) {
-  background-image: url("../../images/bg-04.jpg");
+  background-image: url("../images/bg-04.jpg");
 }
 .events-group__item:nth-child(5) {
-  background-image: url("../../images/bg-05.jpg");
+  background-image: url("../images/bg-05.jpg");
 }
 .events-group__item:nth-child(5) .decoration__ico {
   --horizontal-offset: -85px;
@@ -1151,7 +1151,7 @@ nav:has(.header__menu) {
   width: 165px;
 }
 .events-group__item:nth-child(6) {
-  background-image: url("../../images/bg-06.jpg");
+  background-image: url("../images/bg-06.jpg");
 }
 .events-group__item:nth-child(6) .decoration__ico {
   --horizontal-offset: -85px;
@@ -1159,10 +1159,10 @@ nav:has(.header__menu) {
   width: 140px;
 }
 .events-group__item:nth-child(7) {
-  background-image: url("../../images/bg-07.jpg");
+  background-image: url("../images/bg-07.jpg");
 }
 .events-group__item:nth-child(8) {
-  background-image: url("../../images/bg-08.jpg");
+  background-image: url("../images/bg-08.jpg");
 }
 
 .about-us {
